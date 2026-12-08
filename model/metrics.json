@@ -1,0 +1,12 @@
+{
+  "seed": 25,
+  "epochs": 5,
+  "test_images": 10000,
+  "float_accuracy": 0.9675,
+  "int8_accuracy": 0.9674,
+  "input_scale": 0.0078125,
+  "weight1_scale": 0.0078125,
+  "hidden_scale": 0.125,
+  "weight2_scale": 0.0078125,
+  "hidden_shift": 11
+}
