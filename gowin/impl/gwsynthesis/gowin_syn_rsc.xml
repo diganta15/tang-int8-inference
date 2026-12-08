@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module name="mlp_uart_top" Register="468" Alu="64" Lut="686" T_Register="1406(468)" T_Alu="365(64)" T_Lut="1828(686)" T_MULT12X12="9(0)" T_Bsram="43(0)">
+ <SubModule name="receiver" Register="35" Lut="56" T_Register="35(35)" T_Lut="56(56)"/>
+ <SubModule name="transmitter" Register="23" Lut="34" T_Register="23(23)" T_Lut="34(34)"/>
+ <SubModule name="core" Register="880" Alu="301" Lut="1052" MULT12X12="9" Bsram="43" T_Register="880(880)" T_Alu="301(301)" T_Lut="1052(1052)" T_MULT12X12="9(9)" T_Bsram="43(43)"/>
+</Module>

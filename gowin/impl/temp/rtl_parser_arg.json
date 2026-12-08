@@ -1,0 +1,29 @@
+{
+ "Device" : "GW5A-25A",
+ "Files" : [
+  {
+   "Path" : "/home/gowin/projects/int8_mlp/gowin/src/config.vh",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "/home/gowin/projects/int8_mlp/gowin/src/mlp_core.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "/home/gowin/projects/int8_mlp/gowin/src/mlp_uart_top.sv",
+   "Type" : "verilog"
+  },
+  {
+   "Path" : "/home/gowin/projects/int8_mlp/gowin/src/uart_8n1.sv",
+   "Type" : "verilog"
+  }
+ ],
+ "IncludePath" : [
+
+ ],
+ "LoopLimit" : 2000,
+ "ResultFile" : "/home/gowin/projects/int8_mlp/gowin/impl/temp/rtl_parser.result",
+ "Top" : "",
+ "VerilogStd" : "verilog_2001",
+ "VhdlStd" : "vhdl_93"
+}

@@ -1,0 +1,36 @@
+[
+ {
+  "InstFile" : "/home/gowin/projects/int8_mlp/gowin/src/mlp_uart_top.sv",
+  "InstLine" : 3,
+  "InstName" : "mlp_uart_top",
+  "ModuleFile" : "/home/gowin/projects/int8_mlp/gowin/src/mlp_uart_top.sv",
+  "ModuleLine" : 3,
+  "ModuleName" : "mlp_uart_top",
+  "SubInsts" : [
+   {
+    "InstFile" : "/home/gowin/projects/int8_mlp/gowin/src/mlp_uart_top.sv",
+    "InstLine" : 22,
+    "InstName" : "receiver",
+    "ModuleFile" : "/home/gowin/projects/int8_mlp/gowin/src/uart_8n1.sv",
+    "ModuleLine" : 2,
+    "ModuleName" : "uart_rx_8n1"
+   },
+   {
+    "InstFile" : "/home/gowin/projects/int8_mlp/gowin/src/mlp_uart_top.sv",
+    "InstLine" : 23,
+    "InstName" : "transmitter",
+    "ModuleFile" : "/home/gowin/projects/int8_mlp/gowin/src/uart_8n1.sv",
+    "ModuleLine" : 37,
+    "ModuleName" : "uart_tx_8n1"
+   },
+   {
+    "InstFile" : "/home/gowin/projects/int8_mlp/gowin/src/mlp_uart_top.sv",
+    "InstLine" : 30,
+    "InstName" : "core",
+    "ModuleFile" : "/home/gowin/projects/int8_mlp/gowin/src/mlp_core.sv",
+    "ModuleLine" : 5,
+    "ModuleName" : "mlp_core"
+   }
+  ]
+ }
+]
